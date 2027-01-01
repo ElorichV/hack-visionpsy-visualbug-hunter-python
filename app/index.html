@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Northstar Supply · Demo storefront</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header><strong>Northstar Supply</strong><span>Demo storefront</span></header>
+  <nav aria-label="Store preview">
+    <a href="?state=default">Catalog</a><a href="?state=checkout">Checkout</a>
+    <a href="?state=settings">Settings</a><a href="?state=clean">Clean reference</a>
+  </nav>
+  <main>
+    <p class="eyebrow">STOREFRONT PREVIEW</p>
+    <h1 id="title">Trail essentials</h1>
+    <section class="cards" aria-label="Preview cards">
+      <article class="card">
+        <p class="eyebrow">01 / IN FOCUS</p>
+        <h2 id="product" data-text>Trail-ready equipment bundle</h2>
+        <p id="details" data-contrast>Includes a field pack and reusable flask.</p>
+      </article>
+      <article class="card summary">
+        <p class="eyebrow">02 / NEXT STEP</p>
+        <h2 id="action-title" data-overlap>Make it yours</h2>
+        <button id="primary" data-overlap type="button">Continue</button>
+        <p id="status" role="status"></p>
+      </article>
+    </section>
+  </main>
+</body>
+</html>

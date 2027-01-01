@@ -1,0 +1,6 @@
+[
+  {"viewport": "desktop", "state": "default", "kind": "overlap", "selector": "#primary"},
+  {"viewport": "tablet", "state": "settings", "kind": "low_contrast", "selector": "#details"},
+  {"viewport": "mobile", "state": "default", "kind": "clipped_text", "selector": "#product"},
+  {"viewport": "mobile", "state": "checkout", "kind": "offscreen_button", "selector": "#primary"}
+]

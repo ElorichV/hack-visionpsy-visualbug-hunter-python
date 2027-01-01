@@ -1,0 +1,24 @@
+* { box-sizing: border-box; }
+body { margin: 0; font: 16px/1.5 system-ui, sans-serif; background: #eef4f2; color: #183531; overflow-x: hidden; }
+header, nav { display: flex; flex-wrap: wrap; gap: .75rem 1.5rem; padding: 1rem max(1rem, calc((100vw - 1040px) / 2)); }
+header { justify-content: space-between; background: #163832; color: white; }
+nav { background: #dcebe6; }
+nav a { color: #163832; }
+main { max-width: 1072px; margin: auto; padding: 2rem 1rem; }
+h1 { font-size: clamp(2rem, 5vw, 3.75rem); margin: 0 0 1rem; }
+.eyebrow { color: #35645a; letter-spacing: .12em; font-weight: bold; font-size: .75rem; }
+.cards { display: grid; grid-template-columns: 3fr 2fr; gap: 1rem; }
+.card { min-width: 0; background: white; border: 1px solid #b4cec6; padding: 1.5rem; border-radius: 1rem; }
+.summary { position: relative; }
+button { background: #185a4b; color: white; border: 0; border-radius: .5rem; padding: .65rem 1rem; font: inherit; cursor: pointer; }
+@media (min-width: 1000px) {
+  body[data-state="default"] #primary { position: absolute; left: 2rem; top: 4.35rem; }
+}
+@media (min-width: 601px) and (max-width: 999px) {
+  body[data-state="settings"] #details { color: #bbb; }
+}
+@media (max-width: 600px) {
+  .cards { grid-template-columns: 1fr; }
+  body[data-state="default"] #product { width: 8rem; white-space: nowrap; overflow: hidden; }
+  body[data-state="checkout"] #primary { position: relative; left: calc(100vw - 5rem); }
+}
